@@ -1,0 +1,6 @@
+@RegisterApicallWithAngular_HostAddress = http://localhost:5027
+
+GET {{RegisterApicallWithAngular_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
